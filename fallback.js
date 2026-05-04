@@ -1,7 +1,5 @@
 import { getSocket, isConnected, getStatusNumbers } from "./whatsapp-client.js";
-import {
-  getNumeroAtivoPorHorario,
-} from "./schedule-manager.js";
+import { getNumeroAtivoPorHorario } from "./schedule-manager.js";
 
 let numeroAtivoPorHorario = getNumeroAtivoPorHorario();
 

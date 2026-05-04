@@ -6,7 +6,7 @@ import fs from "fs";
 import path from "path";
 import { fileURLToPath } from "url";
 import { agendarProximaTroca } from "./schedule-manager.js";
-import { validarCodigoWhatsApp } from './auth-validator.js';
+import { validarCodigoWhatsApp } from './whatsapp-module/auth-validator.js';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
